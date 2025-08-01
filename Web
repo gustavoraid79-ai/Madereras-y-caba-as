@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Madereras y Cabañas Río Seco</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #4B3B2B;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      background-color: rgba(245, 222, 179, 0.85); /* color tipo madera clara */
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(75, 59, 43, 0.7);
+      max-width: 450px;
+      width: 100%;
+    }
+    h1 {
+      font-family: 'Georgia', serif;
+      font-size: 2.5em;
+      margin-bottom: 15px;
+      color: #5A4221;
+    }
+    p {
+      font-size: 1.2em;
+      margin: 12px 0;
+      line-height: 1.4;
+    }
+    a.whatsapp-button {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #25D366;
+      color: white;
+      font-weight: bold;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 1.3em;
+      box-shadow: 0 4px 8px rgba(37, 211, 102, 0.6);
+      transition: background-color 0.3s ease;
+    }
+    a.whatsapp-button:hover {
+      background-color: #1ebe5a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Madereras y Cabañas Río Seco</h1>
+    <p><strong>Fabricación de cabañas y ventas de madera misionera</strong></p>
+    <p>📞 Teléfono: <a href="tel:+23791801" style="color:#5A4221; text-decoration:none;">23791801</a></p>
+    <p>📍 Dirección: Ruta 38, Río Seco, al lado de la plaza del matadero</p>
+    <a 
+      href="https://wa.me/54923791801" 
+      class="whatsapp-button" 
+      target="_blank" 
+      rel="noopener noreferrer"
+    >Enviar WhatsApp</a>
+  </div>
+</body>
+</html>
